@@ -2,6 +2,158 @@
   "v": 1,
   "plugins": [
     {
+      "id": "game-companion",
+      "version": "0.3.0",
+      "api": 1,
+      "name": {
+        "zh": "一起打游戏",
+        "en": "Play together"
+      },
+      "description": {
+        "zh": "她陪你打《杀戮尖塔 2》，一边看一边解说：顺风得意，逆风嘴硬，聊天时也能说说这一局。你自己打，或者让 SpireAdvisor 模组替她出牌。",
+        "en": "She keeps you company in Slay the Spire 2 and comments on the run as it goes: smug when it goes well, never beaten when it doesn't. Play yourself, or let the SpireAdvisor mod play her hand."
+      },
+      "does": {
+        "zh": [
+          "读 SpireAdvisor 模组写的牌局记录和日志",
+          "你点「打开」时，改它设置里的两项：把每次选择和当时的局面都记下来（先留一份备份）",
+          "让模组多存一份牌局的局面，每局约 12 MB，只留最近 3 局，更早的由插件删掉",
+          "她打的时候，在本机再问几次模组的小模型「换个局面会怎么选」，好讲出理由；不影响正在打的那一局",
+          "你点「下载」时，从 GitHub（YuuLuo/spirenet）下载打牌的模型，每个角色约 80–110 MB，放进模组的文件夹",
+          "你点按钮时，打开创意工坊或下载页面，或者启动游戏",
+          "关键时刻让 AI 说一句，会消耗额度，可以关掉"
+        ],
+        "en": [
+          "Reads the record of the run and the log that the SpireAdvisor mod writes",
+          "When you click \"Turn on\": changes two of the mod's settings so that it records each choice and what the table looked like (after making a backup)",
+          "Has the mod save the state of the game at every choice, about 12 MB per run; keeps the last 3 runs and deletes older ones",
+          "When she plays: asks the mod's small model on this computer what it would do if things were a little different, to explain its choices; the run that is on stays as it is",
+          "When you click \"Download\": fetches the model that plays from GitHub (YuuLuo/spirenet), about 80–110 MB per character, into the mod's folder",
+          "When you click a button: opens the Steam Workshop or the download page, or starts the game",
+          "Has the AI say a line at key moments, which uses your quota; can be switched off"
+        ]
+      },
+      "ref": "56f0b0785d23596edf6ae07218f7658a9a0eb811",
+      "path": "plugins/game-companion",
+      "files": [
+        {
+          "path": "README.md",
+          "bytes": 7557,
+          "sha256": "d524219cd4e8164cc5d396d19ef5442f94fbaab2cd189fd9a4fa16d65605a1f2"
+        },
+        {
+          "path": "main.js",
+          "bytes": 15793,
+          "sha256": "dc60198a875f7a54b46bb9418d3f0e6e40c4406dbd6093df8c35a466a881d76b"
+        },
+        {
+          "path": "plugin.json",
+          "bytes": 4321,
+          "sha256": "dfe316a941bbd436ee4494019aec942e43b9c3c566cc383423e32da52e851ccc"
+        },
+        {
+          "path": "src/ask.js",
+          "bytes": 12406,
+          "sha256": "8e2dce55a5c29efecdf2e0fca0d21d47cd7007aad2737aa80caee6c6e501bd52"
+        },
+        {
+          "path": "src/companion.js",
+          "bytes": 13137,
+          "sha256": "dc1fc86dde773f3d7dbfc6db8bbc9b5d788f85f85dfa5dbdb77ab147ec6d4f6a"
+        },
+        {
+          "path": "src/events.js",
+          "bytes": 10138,
+          "sha256": "c04b5ebc4996e35fb8c2a9e8a8df11746e9c0f04b74037abae77eb0ba514d05a"
+        },
+        {
+          "path": "src/explain.js",
+          "bytes": 11514,
+          "sha256": "160be9672ecd705b60de7ebe0c544d8ce993a3582463c4614ca52d2673f903db"
+        },
+        {
+          "path": "src/forecast.js",
+          "bytes": 2271,
+          "sha256": "a61465c21fa121bf900e04d52052637ed93802e432b20b3c4f912190547ee29a"
+        },
+        {
+          "path": "src/frame.js",
+          "bytes": 7698,
+          "sha256": "8ee761029d6c7cf4166a2412662c6ae7a6874b734766dd9056be754a33bc9ecc"
+        },
+        {
+          "path": "src/frames.js",
+          "bytes": 3207,
+          "sha256": "b5e628f46a70b2717480ca9ba60a87ce93f8dc87d5c11f2140c9ae97c296f0ad"
+        },
+        {
+          "path": "src/labels.js",
+          "bytes": 1589,
+          "sha256": "e7e06a416544dbc41b46697ed4b6000928773f33f5b934f5f7dfa5eaa47f6af9"
+        },
+        {
+          "path": "src/lines/dragon.js",
+          "bytes": 28974,
+          "sha256": "a0e8926c875022acf4eb168a027330bcfbab0953844fdf0df42928fc7f645b2e"
+        },
+        {
+          "path": "src/lines/index.js",
+          "bytes": 3945,
+          "sha256": "933301b92db13c9618c49d69a899189413fd577adb05b0f5e405c34524f54285"
+        },
+        {
+          "path": "src/lines/ojousama.js",
+          "bytes": 47250,
+          "sha256": "253f75ac2be2b132a16fb452d8b4c3527ea88d14ae67dce552fb636218fab675"
+        },
+        {
+          "path": "src/lines/plain.js",
+          "bytes": 13042,
+          "sha256": "cae937470012212fb7b918da8230031ec5d1c5ea71157dfdf39d971d4fc0a105"
+        },
+        {
+          "path": "src/lines/whale.js",
+          "bytes": 28048,
+          "sha256": "d656f470e4d1eae4896ddb180ed528e4c1c9c245ca24a4cac97ba3ebe6e5ff2a"
+        },
+        {
+          "path": "src/names.js",
+          "bytes": 4379,
+          "sha256": "fc0a325eb7ed658dc205d6714594411b9b7c317f8317d5d68ec8353f27b243f3"
+        },
+        {
+          "path": "src/sts2.js",
+          "bytes": 6690,
+          "sha256": "ede17ac0d4e5ff4ce2ac82ee47533021eb29d5a09c39f41fecf02e731a854c5f"
+        },
+        {
+          "path": "src/tail.js",
+          "bytes": 3680,
+          "sha256": "91c3f3e1790ecc7c59ee35ffcb5424ee4a5cd4c2813f96ce9bfcbba0fd54bb40"
+        },
+        {
+          "path": "src/weights.js",
+          "bytes": 3750,
+          "sha256": "e371d5d4accb9ad648fcaf67e72b35ab8092162b874268431c83b10ae5421e17"
+        },
+        {
+          "path": "src/why.js",
+          "bytes": 7635,
+          "sha256": "b12bd3a34531faec6a33471f47a605d2e06b7d735a1edc408c0f91847b9eae1d"
+        },
+        {
+          "path": "tools/replay.js",
+          "bytes": 3044,
+          "sha256": "265dd4fb091c2fec33ad057d292f4dadc9e8e67e352388aaf5e908c908b8c959"
+        },
+        {
+          "path": "tools/why-report.js",
+          "bytes": 8748,
+          "sha256": "e508a8ddb7fea6e010b039ebf8790f0b0521e1258ece9b3e90b1d1bb5716f1b6"
+        }
+      ]
+    },
+    {
       "id": "hello",
       "version": "0.1.0",
       "api": 1,
