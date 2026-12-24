@@ -1,0 +1,15 @@
+{
+  "id": "hello",
+  "version": "0.1.0",
+  "api": 1,
+  "main": "main.js",
+  "name": { "zh": "打个招呼", "en": "Say hello" },
+  "description": { "zh": "最小的示例插件：打开时她挥挥手，说一句话。写自己的插件可以从它抄起。", "en": "The smallest example: she waves and says a line when it starts. A place to begin your own plugin." },
+  "does": {
+    "zh": ["打开时挥挥手，说一句话", "不联网，不读写你的文件"],
+    "en": ["Waves and says a line when it starts", "Doesn't go online or touch your files"]
+  },
+  "settings": [
+    { "key": "greet", "type": "toggle", "default": true, "label": { "zh": "打开时打招呼", "en": "Say hello when it starts" } }
+  ]
+}

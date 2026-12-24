@@ -1,0 +1,13 @@
+{
+  "name": "claude-ojousama-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plugins for Claude Ojousama",
+  "license": "MIT",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\" \"plugins/*/tests/*.test.js\"",
+    "check": "node tools/build-index.js --check",
+    "index": "node tools/build-index.js"
+  }
+}
