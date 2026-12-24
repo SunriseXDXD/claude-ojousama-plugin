@@ -1,0 +1,63 @@
+{
+  "id": "game-companion",
+  "version": "0.3.0",
+  "api": 1,
+  "main": "main.js",
+  "name": { "zh": "一起打游戏", "en": "Play together" },
+  "description": {
+    "zh": "她陪你打《杀戮尖塔 2》，一边看一边解说：顺风得意，逆风嘴硬，聊天时也能说说这一局。你自己打，或者让 SpireAdvisor 模组替她出牌。",
+    "en": "She keeps you company in Slay the Spire 2 and comments on the run as it goes: smug when it goes well, never beaten when it doesn't. Play yourself, or let the SpireAdvisor mod play her hand."
+  },
+  "does": {
+    "zh": [
+      "读 SpireAdvisor 模组写的牌局记录和日志",
+      "你点「打开」时，改它设置里的两项：把每次选择和当时的局面都记下来（先留一份备份）",
+      "让模组多存一份牌局的局面，每局约 12 MB，只留最近 3 局，更早的由插件删掉",
+      "她打的时候，在本机再问几次模组的小模型「换个局面会怎么选」，好讲出理由；不影响正在打的那一局",
+      "你点「下载」时，从 GitHub（YuuLuo/spirenet）下载打牌的模型，每个角色约 80–110 MB，放进模组的文件夹",
+      "你点按钮时，打开创意工坊或下载页面，或者启动游戏",
+      "关键时刻让 AI 说一句，会消耗额度，可以关掉"
+    ],
+    "en": [
+      "Reads the record of the run and the log that the SpireAdvisor mod writes",
+      "When you click \"Turn on\": changes two of the mod's settings so that it records each choice and what the table looked like (after making a backup)",
+      "Has the mod save the state of the game at every choice, about 12 MB per run; keeps the last 3 runs and deletes older ones",
+      "When she plays: asks the mod's small model on this computer what it would do if things were a little different, to explain its choices; the run that is on stays as it is",
+      "When you click \"Download\": fetches the model that plays from GitHub (YuuLuo/spirenet), about 80–110 MB per character, into the mod's folder",
+      "When you click a button: opens the Steam Workshop or the download page, or starts the game",
+      "Has the AI say a line at key moments, which uses your quota; can be switched off"
+    ]
+  },
+  "links": ["https://steamcommunity.com/", "steam://rungameid/2868840", "https://github.com/YuuLuo/"],
+  "settings": [
+    {
+      "key": "talk", "type": "select", "default": "normal", "label": { "zh": "她的话", "en": "How chatty" },
+      "options": [
+        { "value": "quiet", "label": { "zh": "安静（只说大事）", "en": "Quiet (big moments only)" } },
+        { "value": "normal", "label": { "zh": "正常", "en": "Normal" } },
+        { "value": "lively", "label": { "zh": "话多（全程解说）", "en": "Lively (non-stop commentary)" } }
+      ]
+    },
+    {
+      "key": "why", "type": "select", "default": "she", "label": { "zh": "讲解为什么这么打", "en": "Explain the choices" },
+      "options": [
+        { "value": "off", "label": { "zh": "不讲", "en": "Off" } },
+        { "value": "she", "label": { "zh": "她打的时候讲", "en": "When she plays" } },
+        { "value": "both", "label": { "zh": "我打的时候也讲", "en": "When I play, too" } }
+      ]
+    },
+    { "key": "ai", "type": "toggle", "default": true, "label": { "zh": "关键时刻让 AI 说一句（会消耗额度）", "en": "Let the AI speak at key moments (uses your quota)" } },
+    { "key": "overlay", "type": "toggle", "default": true, "label": { "zh": "游戏全屏时也留在画面上", "en": "Stay on screen when the game is full screen" } },
+    {
+      "key": "character", "type": "select", "default": "IRONCLAD", "label": { "zh": "下载哪个角色的模型", "en": "Which character's model to download" },
+      "options": [
+        { "value": "IRONCLAD", "label": { "zh": "铁甲战士", "en": "Ironclad" } },
+        { "value": "SILENT", "label": { "zh": "静默猎手", "en": "Silent" } },
+        { "value": "DEFECT", "label": { "zh": "故障机器人", "en": "Defect" } },
+        { "value": "REGENT", "label": { "zh": "储君", "en": "Regent" } },
+        { "value": "NECROBINDER", "label": { "zh": "亡灵契约师", "en": "Necrobinder" } },
+        { "value": "FOOL", "label": { "zh": "愚者", "en": "Fool" } }
+      ]
+    }
+  ]
+}
