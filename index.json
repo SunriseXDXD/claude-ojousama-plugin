@@ -1,0 +1,42 @@
+{
+  "v": 1,
+  "plugins": [
+    {
+      "id": "hello",
+      "version": "0.1.0",
+      "api": 1,
+      "name": {
+        "zh": "打个招呼",
+        "en": "Say hello"
+      },
+      "description": {
+        "zh": "最小的示例插件：打开时她挥挥手，说一句话。写自己的插件可以从它抄起。",
+        "en": "The smallest example: she waves and says a line when it starts. A place to begin your own plugin."
+      },
+      "does": {
+        "zh": [
+          "打开时挥挥手，说一句话",
+          "不联网，不读写你的文件"
+        ],
+        "en": [
+          "Waves and says a line when it starts",
+          "Doesn't go online or touch your files"
+        ]
+      },
+      "ref": "f4ae6b8e8614779f901694ac439af48ec3a21da9",
+      "path": "plugins/hello",
+      "files": [
+        {
+          "path": "main.js",
+          "bytes": 1194,
+          "sha256": "59fa01d6e9c8be11396d65a1f5103635fa505d3aa75f1165dfc8c4bd372adfe5"
+        },
+        {
+          "path": "plugin.json",
+          "bytes": 719,
+          "sha256": "037c390e43fa529568463f22bdc2687d61e305065311a9645cb5fb47ec0b133a"
+        }
+      ]
+    }
+  ]
+}
